@@ -71,3 +71,7 @@ msbuild DisplayColorTester.slnx /t:Build /p:Configuration=Release /p:Platform=x6
 ```
 
 See [Docs/ImplementationPlan.md](Docs/ImplementationPlan.md) for the staged implementation history, rendering policy, limitations, and validation checklist.
+
+## License
+
+Copyright (C) 2026 Nitric. DisplayColorTester is licensed under the GNU General Public License, version 3 or (at your option) any later version (`GPL-3.0-or-later`). See [LICENSE](LICENSE) for the full text.
